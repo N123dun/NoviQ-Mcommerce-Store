@@ -1,0 +1,6 @@
+{
+  "name": "Noviq M-Commerce Store",
+  "description": "Cross-platform Mobile Commerce shopping application with Express REST CRUD API and PayHere Sandbox integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
